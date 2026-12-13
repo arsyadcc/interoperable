@@ -18,6 +18,6 @@ Jika memindahkan karya Anda membutuhkan akun aktif atau izin dari vendor, Anda t
 
 Interoperabilitas yang sesungguhnya sudah ada, dan tidak memerlukan komite. Ia lahir dari protokol dan format terbuka yang Anda miliki. Teks biasa, Markdown, JSON, CSV, SQLite, [file over app](https://stephango.com/file-over-app). Aplikasi atau agen apa pun bisa membaca sebuah folder berisi file secara offline, tanpa login atau kunci API.
 
-Jangan biarkan platform teknologi raksasa mendefinisikan ulang interoperabilitas sebagai integrasi antarsilo. Jika Anda tidak bisa membuka dan memindahkan karya Anda tanpa meminta izin pihak ketiga, itu bukan interoperabel.
+Jangan biarkan platform teknologi raksasa mendefinisikan ulang interoperabilitas sebagai integrasi antarsilo. Jika Anda tidak bisa membuka dan memindahkan karya Anda tanpa meminta izin pihak ketiga, itu tidak interoperabel.
 
 Interoperabilitas tidak butuh izin. Jika Anda membuat alat yang mendukung gagasan ini dan ingin ikut menandatangani surat ini, cukup tambahkan nama Anda ke daftar di [repo sumber terbuka](https://github.com/kepano/interoperable) ini.
