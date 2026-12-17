@@ -1,5 +1,5 @@
 ---
-title: Konteks yang Interoperabel
+title: Konteks Interoperabel
 subtitle: Interoperabilitas tidak butuh izin.
 lastUpdated: "Terakhir diperbarui {date}"
 signedBy: Ditandatangani oleh
